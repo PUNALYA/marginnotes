@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Margin Notes Books</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#">Margin Notes</a>
+  <nav>
+    <a href="#shelf">Shop</a>
+    <a href="#visit">Visit</a>
+    <button id="cartBtn" aria-label="Open cart">Cart (<span id="cartCount">0</span>)</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Books worth<br>writing in the margins of.</h1>
+    <p>A small independent bookshop. Browse our shelves, add what catches your eye, and we'll pack it for pickup or delivery.</p>
+    <a class="btn" href="#shelf">Browse the shelf</a>
+  </section>
+
+  <section id="shelf" class="shelf">
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search by title or author" aria-label="Search books">
+      <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+    </div>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>No books match that search. Try a different title, author or category.</p>
+  </section>
+
+  <section id="visit" class="visit">
+    <h2>Visit the shop</h2>
+    <p>12 Library Street, Thanjavur<br>Open every day, 10 am to 8 pm<br>hello@marginnotes.example</p>
+  </section>
+</main>
+
+<footer>© 2026 Margin Notes Books</footer>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-head"><h2>Your cart</h2><button id="closeCart" aria-label="Close cart">Close</button></div>
+  <ul id="cartList"></ul>
+  <p id="cartEmpty" class="empty">Your cart is empty. Add a book from the shelf.</p>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <button class="btn" id="checkout">Place order</button>
+  </div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
